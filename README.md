@@ -1,2 +1,2 @@
-# FractalForge
-Разработка программной среды для исследования фрактальной геометрии. Интерактивная визуализация фракталов, изменение математических параметров, генерация изображений, анализ закономерностей и исследование методов восстановления формул по заданным структурам.
+# fractalforge
+Interactive fractal research studio for mathematical visualization, formula exploration and analysis. Technical development by Alexander Sukharev.
